@@ -3,7 +3,7 @@ int main()
 {
     int n, temp, rem, sum = 0;
     printf("Enter a number: ");
-scanf("%d", &n);
+    scanf("%d", &n);
     temp = n;
 
     while(n > 0)
